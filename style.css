@@ -1,9 +1,22 @@
+@import url('./RECURSOS/Satoshi_Complete/Fonts/WEB/css/satoshi.css');
+
 h1{
     color: grey;
+    font-family: "satoshi-black", sans-serif;
+    letter-spacing: 1.5px;
+    font-size: 30px;
 }
 .ca-em {
     color: #5a0e1b;
+    font-size: 35px;
 }
 .cont{
     color: black;
+}
+nav{
+    word-spacing: 10px;
+    text-align: right;
+}
+.np{
+    word-spacing: 2.5px;
 }
