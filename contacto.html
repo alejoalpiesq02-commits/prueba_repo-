@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CONTACTO</title>
+</head>
+<body>
+    <header>
+        <div class="isologo">
+            <img src="">
+        </div>
+        <nav>
+            <a href="./nuestro-proceso.html"> NUESTRO PROCESO </a>
+                    <a href="./servicios.html"> SERVICIOS </a>
+                    <a href="./index.html">HOME</a>
+                    <a href=""> LUXA APP </a>
+        </nav>
+    </header>
+    <main>
+        <h1 class="cont">¿Qué debería funcionar mejor en tu empresa?</h1>
+        <p>¿Qué debería funcionar mejor en tu empresa? Contanos cómo trabajan hoy y qué les gustaría resolver. Puede ser un proceso, la conexión entre sistemas o una herramienta que necesitan desarrollar.</p>
+        <form>
+            <div>
+                <label form="fullname">Nombre completo:</label>
+                <input type="text" id="fullname" name="nombre-completo" required>
+            </div>
+            <div>
+                <label form="Empresa">Nombre de tu Empresa o Proyecto</label>
+                <input type="text" id="Empresa" name="nombre-empresa" required>
+            </div>
+            <div>
+                <label form="correo">correo electronico</label>
+                <input type="email" id="correo" name="correo-electronico" required>
+            </div>
+            <div>
+                <label form="tu-proyecto">¿Cómo lo resuelven hoy, y qué te gustaria que cambie?</label>
+                <textarea id="tu-proyecto"></textarea>
+            </div>
+            <div>
+                <label form="necesidad">¿Qué te gustaría mejorar?</label>
+                <select id="necesidad" name="necesidad-eleccion" required>
+                    <option value="tareas-manuales" disabled selected>seleciona una opcion</option>
+                     <option value="tareas-manuales">
+                        Reducir tareas manuales y repetitivas
+                    </option>
+
+                    <option value="atencion-clientes">
+                        Organizar la atención y el seguimiento de clientes
+                    </option>
+
+                    <option value="integraciones">
+                        Conectar información entre áreas y sistemas
+                    </option>
+
+                    <option value="aplicacion">
+                        Desarrollar una aplicación a medida
+                    </option>
+
+                    <option value="web">
+                        Crear o mejorar la web de la empresa
+                    </option>
+
+                    <option value="otra">
+                        Conversar sobre otra necesidad
+                    </option>
+                </select>
+            </div>
+            <button>ENVIAR RESPUESTA</button>
+        </form>
+    </main>
+</body>
+</html>
