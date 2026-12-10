@@ -1,5 +1,84 @@
 @import url('./RECURSOS/Satoshi_Complete/Fonts/WEB/css/satoshi.css');
 
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "satoshi-regular";
+}
+:root{
+  /* ROJO BLACK CHERRY */
+  --luxa-rojo-50:  #FAF2F4;
+  --luxa-rojo-100: #F0DCE1;
+  --luxa-rojo-200: #DDB0BB;
+  --luxa-rojo-300: #BB6476;
+  --luxa-rojo-400: #8B3144;
+  --luxa-rojo-500: #5A0E1B; /* Rojo original del manual */
+  --luxa-rojo-600: #4B0C17;
+  --luxa-rojo-700: #3B0912;
+  --luxa-rojo-800: #2A070D;
+  --luxa-rojo-900: #1B0509;
+
+  /* NEUTROS */
+  --luxa-neutral-50:  #F7F7F8;
+  --luxa-neutral-100: #EDEDEF;
+  --luxa-neutral-200: #D5D6DA;
+  --luxa-neutral-300: #B4B7BE;
+  --luxa-neutral-400: #9297A1;
+  --luxa-neutral-500: #6B7078; /* Acero del manual */
+  --luxa-neutral-600: #4B4E55;
+  --luxa-neutral-700: #303034;
+  --luxa-neutral-800: #1B1B1D; /* Grafito del manual */
+  --luxa-neutral-900: #111113;
+  --luxa-neutral-950: #0A0A0B; /* Negro del manual */
+
+  /* FONDOS Y SUPERFICIES */
+  --color-fondo:            var(--luxa-neutral-950);
+  --color-superficie:       var(--luxa-neutral-900);
+  --color-superficie-alta:  var(--luxa-neutral-800);
+  --color-superficie-hover: var(--luxa-neutral-700);
+  --color-overlay:         rgb(10 10 11 / 80%);
+
+  /* TEXTOS */
+  --color-texto:            var(--luxa-neutral-50);
+  --color-texto-secundario: var(--luxa-neutral-300);
+  --color-texto-suave:      var(--luxa-neutral-400);
+
+  /* BORDES */
+  --color-borde:       var(--luxa-neutral-700);
+  --color-borde-fuerte: var(--luxa-neutral-500);
+  --color-foco:        var(--luxa-rojo-300);
+
+  /* MARCA Y BOTONES */
+  --color-primario:         var(--luxa-rojo-500);
+  --color-primario-hover:   var(--luxa-rojo-400);
+  --color-primario-activo:  var(--luxa-rojo-600);
+  --color-sobre-primario:   var(--luxa-neutral-50);
+
+  /* ENLACES SOBRE FONDO OSCURO */
+  --color-enlace:       var(--luxa-rojo-200);
+  --color-enlace-hover: var(--luxa-rojo-100);
+
+  /* ESTADOS: PROPUESTA FUNCIONAL, FUERA DE LA PALETA DE MARCA */
+  --color-exito:            #8BD5AC;
+  --color-exito-fondo:      #11271C;
+
+  --color-advertencia:      #E8C477;
+  --color-advertencia-fondo:#2C2313;
+
+  --color-error:            #F2A0AB;
+  --color-error-fondo:      #32131B;
+
+  --color-info:             #A4C5EB;
+  --color-info-fondo:       #152334;
+}
+
+body{
+    width: 90%;
+    margin: 0px auto;
+    max-width: 1920px;
+    background-color: var(--luxa-neutral-800);
+}
 h1{
     color: grey;
     font-family: "satoshi-black", sans-serif;
@@ -13,10 +92,57 @@ h1{
 .cont{
     color: black;
 }
-nav{
-    word-spacing: 10px;
-    text-align: right;
+a{
+    text-decoration: none;
+    color: white;
 }
-.np{
-    word-spacing: 2.5px;
+
+p{
+    text-align: justify;
+    color: white
+}
+.fot{
+     font-size: 15px;
+     color: white;
+}
+.en-vi{
+    border-radius: 15px;
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 10px 10px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+
+    width: 80%;
+    height: 40px;
+    margin: 20px auto;
+    padding: 0 20px;
+
+    border-radius: 20px;
+    box-sizing: border-box;
+    font-size: 12px;
+
+    background-color: rgb(10 10 11 / 60%);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgb(255 255 255 / 12%);
+    
+}
+.header-logo img{
+    width: auto;
+    height: 45px;
+    object-fit: contain;
+
+}
+.header-nav{
+    margin: 0px 10px;
+    word-spacing: 15px; 
+}
+.header-btn{
+    color: white
 }
