@@ -119,12 +119,12 @@ header{
     align-items: center;
     flex-direction: row;
 
-    width: 80%;
-    height: 40px;
+    width: 95%;
+    height: 50px;
     margin: 20px auto;
     padding: 0 20px;
 
-    border-radius: 20px;
+    border-radius: 25px;
     box-sizing: border-box;
     font-size: 12px;
 
@@ -140,9 +140,29 @@ header{
 
 }
 .header-nav{
-    margin: 0px 10px;
     word-spacing: 15px; 
 }
 .header-btn{
-    color: white
+    display: inline-flex;
+    justify-content: center;
+    text-align: center;
+
+     color: white;
+    font-size: 10px;
+    white-space: nowrap;
+
+    border: 1px solid transparent;
+    background-color: transparent;
+    text-decoration: none;
+
+    padding: 8px 20px;
+    border-radius: 25px;
+
+    
+}
+.header-btn:hover{
+    border: 1px solid var(--luxa-rojo-400);
+    background-color: var(--luxa-rojo-600);
+    transition:  0.1s;
+    
 }
